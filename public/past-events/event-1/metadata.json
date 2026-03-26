@@ -1,0 +1,28 @@
+{
+  "id": "event-1",
+  "title": "Crystal Mountain Ski Day 2024",
+  "date": "February 2024",
+  "description": "Over 30 women joined us for a day of skiing and snowboarding at Crystal Mountain. Perfect powder conditions and amazing vibes!",
+  "attendees": 32,
+  "location": "Crystal Mountain Resort",
+  "images": [
+    {
+      "filename": "image-1.jpg",
+      "alt": "Group of women skiers at Crystal Mountain summit",
+      "caption": "Summit celebration with the whole crew!"
+    },
+    {
+      "filename": "image-2.jpg",
+      "alt": "Women skiing down powder slopes",
+      "caption": "Fresh tracks in perfect powder"
+    },
+    {
+      "filename": "image-3.jpg",
+      "alt": "Lunch break at the lodge",
+      "caption": "Warming up with hot cocoa and new friends"
+    }
+  ],
+  "featured": true,
+  "category": "ski-day",
+  "difficulty": "all-levels"
+}

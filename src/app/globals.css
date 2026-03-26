@@ -1,4 +1,10 @@
 @import "tailwindcss";
+@import "./snowfall.css";
+@import "./cursor.css";
+
+html {
+	scroll-behavior: smooth;
+}
 
 :root {
 	--background: #ffffff;

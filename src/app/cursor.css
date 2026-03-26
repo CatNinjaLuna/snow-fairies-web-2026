@@ -1,0 +1,44 @@
+/* Ice blue cursor color using CSS filter */
+body {
+  /* Standard cursors with ice blue tint */
+}
+
+/* Unfortunately, we cannot directly change the color of system cursors
+   CSS doesn't support coloring native cursor icons
+   The cursor property only accepts cursor type or custom images
+   
+   Alternative approaches would be:
+   1. Use a custom cursor image (which you don't want)
+   2. Use JavaScript to create a custom cursor element
+   3. Keep the default cursor as is
+*/
+
+/* Keep default cursor styles */
+* {
+  cursor: auto;
+}
+
+a, 
+button, 
+input[type="button"], 
+input[type="submit"],
+select,
+[role="button"] {
+  cursor: pointer;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="search"],
+input[type="tel"],
+input[type="url"],
+textarea {
+  cursor: text;
+}
+
+[disabled],
+.disabled,
+.cursor-not-allowed {
+  cursor: not-allowed;
+}

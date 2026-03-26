@@ -1,0 +1,23 @@
+{
+  "id": "event-2",
+  "title": "Beginner's Snowboard Workshop",
+  "date": "January 2024",
+  "description": "Our first-timer friendly workshop helped 15 women learn the basics of snowboarding in a supportive environment.",
+  "attendees": 15,
+  "location": "Snoqualmie Pass",
+  "images": [
+    {
+      "filename": "image-1.jpg",
+      "alt": "Women learning to snowboard with instructor",
+      "caption": "First time standing on a board!"
+    },
+    {
+      "filename": "image-2.jpg",
+      "alt": "Group practice session",
+      "caption": "Practicing together on the bunny slope"
+    }
+  ],
+  "featured": true,
+  "category": "workshop",
+  "difficulty": "beginner"
+}

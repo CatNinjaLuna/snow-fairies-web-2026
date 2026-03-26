@@ -1,0 +1,33 @@
+{
+  "id": "event-3",
+  "title": "Stevens Pass Weekend Trip",
+  "date": "December 2023",
+  "description": "A weekend getaway combining skiing, hot cocoa, and friendship. We conquered new trails and celebrated every achievement!",
+  "attendees": 28,
+  "location": "Stevens Pass",
+  "images": [
+    {
+      "filename": "image-1.jpg",
+      "alt": "Group photo at Stevens Pass lodge",
+      "caption": "Weekend warriors ready to shred!"
+    },
+    {
+      "filename": "image-2.jpg",
+      "alt": "Sunset skiing session",
+      "caption": "Golden hour on the slopes"
+    },
+    {
+      "filename": "image-3.jpg",
+      "alt": "Apres-ski celebration",
+      "caption": "Celebrating a great day on the mountain"
+    },
+    {
+      "filename": "image-4.jpg",
+      "alt": "Morning fresh powder runs",
+      "caption": "First tracks of the day"
+    }
+  ],
+  "featured": false,
+  "category": "weekend-trip",
+  "difficulty": "intermediate"
+}
